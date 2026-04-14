@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Numbers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 100px;
+   
+}
+.Numbers input {
+    padding: 10px 15px;
+    font-size: 16px;
+    width: 150px;
+    
+}   
+.Buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.Buttons button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.Buttons{
+    gap: 20px;
+}
+
+.Toplama button {
+    background: rgb(234, 167, 255);
+    color: white;
+    border: none;
+}
+
+.Cixma button {
+    background: rgb(255, 135, 205);
+    color: white;
+    border: none;
+}
+
+.Vurma button {
+    background: rgb(127, 127, 255);
+    color: white;
+    border: none;
+
+}
+
+.Bolme button {
+    background: rgb(255, 218, 151);
+    color: white;
+    border: none;
+
+}
+
+.Result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.Result input {
+    padding: 10px 15px;
+    font-size: 16px;
+    width: 150px;
+    
+} 
+
+
